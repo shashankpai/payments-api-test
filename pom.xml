@@ -36,7 +36,7 @@
     <maven-pmd-plugin.version>3.26.0</maven-pmd-plugin.version>
     <spotless-maven-plugin.version>2.44.4</spotless-maven-plugin.version>
     <google-java-format.version>1.25.2</google-java-format.version>
-    <jacoco-maven-plugin.version>0.8.12</jacoco-maven-plugin.version>
+    <jacoco-maven-plugin.version>0.8.15</jacoco-maven-plugin.version>
     <dependency-check-maven.version>12.1.1</dependency-check-maven.version>
     <maven-failsafe-plugin.version>3.5.2</maven-failsafe-plugin.version>
     <maven-surefire-plugin.version>3.5.2</maven-surefire-plugin.version>
